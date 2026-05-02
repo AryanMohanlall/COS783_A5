@@ -1,0 +1,62 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+my_analyzer/venv/
+
+# Environment and local config
+.env
+.env.*
+*.local
+
+# Build and packaging artifacts
+build/
+dist/
+*.egg-info/
+*.egg
+
+# IDE/editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ML model/download artifacts
+*.pt
+*.pth
+*.onnx
+*.engine
+models/
+weights/
+runs/
+
+# Generated media and reports
+outputs/
+reports/
+*.log
+*.tmp
+*.bak
+
+# Sample large media files
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm

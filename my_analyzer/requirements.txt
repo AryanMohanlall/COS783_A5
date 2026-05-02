@@ -1,0 +1,11 @@
+opencv-python
+Pillow
+numpy
+ultralytics
+deepface
+transformers
+torch
+torchvision
+exifread
+scipy
+moviepy
